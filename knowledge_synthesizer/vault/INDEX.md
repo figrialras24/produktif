@@ -4,6 +4,7 @@ Koleksi ringkasan pengetahuan teknis, pola arsitektur, dan referensi sistem.
 
 ## 🗓️ Catatan Harian (Daily Syntheses)
 
+- [[daily/2026-12-25.md|2026-12-25]] - Ringkasan Wawasan Teknis
 - [[daily/2026-12-24.md|2026-12-24]] - Ringkasan Wawasan Teknis
 - [[daily/2026-12-23.md|2026-12-23]] - Ringkasan Wawasan Teknis
 - [[daily/2026-12-22.md|2026-12-22]] - Ringkasan Wawasan Teknis
